@@ -1,0 +1,8 @@
+name = "daily-mao"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# 绑定子域名
+routes = [
+  { pattern = "dailymao.missyouc.com", custom_domain = true }
+]

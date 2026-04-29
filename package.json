@@ -1,0 +1,13 @@
+{
+  "name": "daily-mao",
+  "version": "1.0.0",
+  "description": "每日毛选 - 每天一条毛泽东语录",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.86.0"
+  }
+}
